@@ -1,0 +1,283 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--nav-height);
+  background-color: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+
+.scrolled {
+  height: 70px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.navContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoImage {
+  object-fit: contain;
+}
+
+.navLinks {
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.navLinks a {
+  font-weight: 500;
+  color: var(--text-main);
+  transition: var(--transition-fast);
+  font-size: 1rem;
+  position: relative;
+}
+
+.navLinks a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--primary-blue);
+  transition: width 0.3s ease;
+}
+
+.navLinks a:hover {
+  color: var(--primary-blue);
+}
+
+.navLinks a:hover::after {
+  width: 100%;
+}
+
+.dropdownContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.dropdownToggle {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--text-main);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  position: relative;
+  transition: var(--transition-fast);
+  padding: 10px 0;
+}
+
+.dropdownToggle::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 6px;
+  left: 0;
+  background-color: var(--primary-blue);
+  transition: width 0.3s ease;
+}
+
+.dropdownContainer:hover .dropdownToggle {
+  color: var(--primary-blue);
+}
+
+.dropdownContainer:hover .dropdownToggle::after {
+  width: 100%;
+}
+
+.megaMenu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  width: 600px;
+  background: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--border-color);
+  padding: 1.5rem;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.3s ease;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.dropdownContainer:hover .megaMenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(-50%) translateY(0);
+  pointer-events: auto;
+}
+
+.megaGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.megaItem {
+  display: block;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: background 0.2s ease;
+}
+
+.megaItem:hover {
+  background: var(--light-blue);
+}
+
+.megaItem::after {
+  display: none !important;
+}
+
+.megaItem h4 {
+  font-size: 1rem;
+  color: var(--text-main);
+  margin-bottom: 0.3rem;
+  transition: color 0.2s ease;
+}
+
+.megaItem:hover h4 {
+  color: var(--primary-blue);
+}
+
+.megaItem p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.callBtn {
+  position: relative;
+  display: inline-flex;
+  gap: 8px;
+  padding: 12px 28px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--white);
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  z-index: 1;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  background: transparent;
+}
+
+.callBtn::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: linear-gradient(90deg, #1C5BC2, #0A3D91, #4DE1C1, #1C5BC2);
+  background-size: 300% 100%;
+  z-index: -2;
+  animation: futuristicGlow 4s linear infinite;
+  border-radius: 50px;
+}
+
+.callBtn::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  background: rgba(10, 61, 145, 0.9);
+  backdrop-filter: blur(5px);
+  border-radius: 50px;
+  z-index: -1;
+  transition: opacity 0.3s ease;
+}
+
+.callBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(77, 225, 193, 0.4);
+}
+
+.callBtn:hover::after {
+  opacity: 0.5;
+}
+
+@keyframes futuristicGlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.mobileToggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+.mobileCallBtn {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .mobileToggle {
+    display: block;
+  }
+  
+  .navLinks {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    flex-direction: column;
+    padding: 2rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+    transition: clip-path 0.4s ease-in-out;
+    border-top: 1px solid var(--border-color);
+  }
+
+  .navLinks.open {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  .navLinks a {
+    color: var(--text-main);
+    font-size: 1.2rem;
+  }
+
+  .navLinks a::after {
+    display: none;
+  }
+
+  .callBtn {
+    display: none;
+  }
+
+  .mobileCallBtn {
+    display: flex;
+    margin-top: 1rem;
+    width: 100%;
+  }
+}

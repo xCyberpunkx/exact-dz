@@ -1,0 +1,84 @@
+.pageContainer {
+  padding-top: 0;
+  padding-bottom: 6rem;
+  background-color: var(--white);
+  min-height: 40vh;
+}
+
+.breadcrumb {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.breadcrumb a {
+  color: var(--primary-blue);
+  font-weight: 500;
+}
+
+.breadcrumb span {
+  margin: 0 8px;
+}
+
+.title {
+  font-size: 3rem;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+  font-weight: 800;
+}
+
+.contentWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+}
+
+.leadText {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.paragraph {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.list {
+  margin: 1rem 0 2rem 1.5rem;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.list li {
+  position: relative;
+  list-style-type: none;
+  margin-bottom: 0.5rem;
+}
+
+.list li::before {
+  content: '•';
+  color: var(--secondary-blue);
+  position: absolute;
+  left: -1.2rem;
+  font-size: 1.5rem;
+  top: -4px;
+}
+
+.subTitle {
+  font-size: 1.8rem;
+  color: var(--text-main);
+  margin: 2rem 0 1rem 0;
+}
+
+.divider {
+  width: 60px;
+  height: 4px;
+  background: var(--primary-blue);
+  margin: 1rem 0 2rem;
+}

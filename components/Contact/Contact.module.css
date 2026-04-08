@@ -1,0 +1,151 @@
+.contactSection {
+  padding: 6rem 0;
+  background-color: var(--light-blue);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.contactContainer {
+  display: flex;
+  gap: 3rem;
+  background: var(--white);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(10, 61, 145, 0.08);
+}
+
+.contactInfo {
+  flex: 0 0 350px;
+  background: linear-gradient(135deg, var(--primary-blue), var(--secondary-blue));
+  color: var(--white);
+  padding: 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.infoTitle {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.infoDesc {
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  margin-bottom: 3rem;
+}
+
+.infoItems {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.infoItem {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.iconBox {
+  width: 40px;
+  height: 40px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.infoItem h4 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+  color: rgba(255,255,255,0.8);
+}
+
+.infoItem p {
+  font-weight: 500;
+  font-size: 1.1rem;
+}
+
+.highlightPhone {
+  color: #4DE1C1 !important;
+  font-size: 1.3rem !important;
+  font-weight: 700 !important;
+}
+
+/* Form Styles */
+.contactFormWrapper {
+  flex: 1;
+  padding: 4rem 3rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.formRow {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.inputGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+.inputGroup input,
+.inputGroup textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: var(--bg-color);
+  transition: all 0.3s ease;
+  color: var(--text-main);
+}
+
+.inputGroup input:focus,
+.inputGroup textarea:focus {
+  outline: none;
+  border-color: var(--secondary-blue);
+  box-shadow: 0 0 0 4px rgba(28, 91, 194, 0.1);
+  background-color: var(--white);
+}
+
+.submitBtn {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  padding: 16px 32px;
+}
+
+@media (max-width: 900px) {
+  .contactContainer {
+    flex-direction: column;
+  }
+  .contactInfo {
+    flex: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .formRow {
+    flex-direction: column;
+  }
+  .contactFormWrapper {
+    padding: 2rem;
+  }
+}

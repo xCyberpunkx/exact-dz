@@ -1,0 +1,45 @@
+.brandsSection {
+  padding: 5rem 0;
+  background-color: var(--white);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.brandsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 3rem;
+  margin-top: 3.5rem;
+  justify-items: center;
+  align-items: center;
+}
+
+.brandItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 150px;
+  height: 80px;
+  transition: transform 0.4s ease;
+}
+
+.brandItem:hover {
+  transform: scale(1.1);
+}
+
+.brandImage {
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .brandsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+  }
+  .brandItem {
+    width: 120px;
+    height: 60px;
+  }
+}

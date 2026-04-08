@@ -1,0 +1,101 @@
+.pageHero {
+  position: relative;
+  padding-top: calc(var(--nav-height) + 3rem);
+  padding-bottom: 4rem;
+  background: linear-gradient(135deg, #f0f4fa 0%, #e8eef8 50%, #f5f7fb 100%);
+  overflow: hidden;
+  min-height: 260px;
+  display: flex;
+  align-items: flex-end;
+}
+
+.animatedBackground {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.blob1, .blob2 {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  opacity: 0.3;
+  z-index: 0;
+}
+
+.blob1 {
+  top: -20%;
+  right: -5%;
+  width: 400px;
+  height: 400px;
+  background: var(--secondary-blue);
+}
+
+.blob2 {
+  bottom: -30%;
+  left: -5%;
+  width: 350px;
+  height: 350px;
+  background: var(--primary-blue);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 0;
+  align-items: center;
+  font-size: 0.95rem;
+  margin-bottom: 1.2rem;
+}
+
+.breadcrumb a {
+  color: var(--text-muted);
+  transition: color 0.2s;
+}
+
+.breadcrumb a:hover {
+  color: var(--primary-blue);
+}
+
+.separator {
+  margin: 0 0.6rem;
+  color: var(--text-muted);
+  opacity: 0.5;
+}
+
+.breadcrumb span:last-child a {
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 0.8rem;
+  line-height: 1.2;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .title {
+    font-size: 2.2rem;
+  }
+  .subtitle {
+    font-size: 1.05rem;
+  }
+}
