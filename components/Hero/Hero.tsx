@@ -17,7 +17,7 @@ const itemVariants = {
   hidden: { opacity: 0, y: 35 },
   visible: { 
     opacity: 1, y: 0,
-    transition: { type: 'spring', stiffness: 120, damping: 14 }
+    transition: { type: 'spring' as const, stiffness: 120, damping: 14 }
   }
 };
 
